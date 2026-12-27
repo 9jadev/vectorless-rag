@@ -1,0 +1,12 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+showEmailPrompt = false
+# Lets citation links open the PDFs: static/ is a shortcut to data/.
+enableStaticServing = true
+# Only this computer can open the app. Other devices on the network cannot.
+address = "localhost"
+
+[theme]
+primaryColor = "#0f766e"
